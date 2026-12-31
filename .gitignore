@@ -4,3 +4,4 @@ public/pdfjs
 dist
 dist-ssr
 .env*
+.wrangler
